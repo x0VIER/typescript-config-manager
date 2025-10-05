@@ -1,0 +1,33 @@
+{
+  "name": "typescript-config-manager",
+  "version": "1.0.0",
+  "description": "Type-safe configuration management system for modern applications",
+  "main": "config-manager.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node config-manager.ts",
+    "test": "jest"
+  },
+  "keywords": [
+    "config",
+    "configuration",
+    "typescript",
+    "settings",
+    "env",
+    "json"
+  ],
+  "author": "x0VIER",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/x0VIER/typescript-config-manager"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
